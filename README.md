@@ -1,1 +1,1 @@
-# core7Consulting
+# core7 Consulting
